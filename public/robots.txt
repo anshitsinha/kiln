@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiln-brown-seven.vercel.app/sitemap.xml
