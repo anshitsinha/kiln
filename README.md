@@ -139,3 +139,7 @@ kiln/
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Case study: [anshit.is-a.dev/works/kiln](https://anshit.is-a.dev/works/kiln) · Built by [Anshit Sinha](https://anshit.is-a.dev)
